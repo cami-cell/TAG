@@ -1,5 +1,3 @@
-Aqui estão as tags listadas na imagem transcritas em formato de texto para você copiar facilmente:
-
 1. `<header>`
 2. `<main>`
 3. `<nav>`
